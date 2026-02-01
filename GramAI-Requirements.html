@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GramAI - Requirements Document</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #2980b9;
+            margin-top: 25px;
+        }
+        h4 {
+            color: #27ae60;
+            margin-top: 20px;
+        }
+        .user-story {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border-left: 4px solid #27ae60;
+        }
+        .acceptance-criteria {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .acceptance-criteria ol {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .acceptance-criteria li {
+            margin: 8px 0;
+            padding: 5px 0;
+        }
+        .glossary-term {
+            font-weight: bold;
+            color: #2980b9;
+        }
+        .intro {
+            background-color: #e8f4fd;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-left: 4px solid #3498db;
+        }
+        .requirement-number {
+            background-color: #3498db;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GramAI - Requirements Document</h1>
+        
+        <div class="intro">
+            <h2>Introduction</h2>
+            <p>GramAI is a voice-first civic assistant designed specifically for rural communities in India. The system provides accessible information about government schemes, healthcare, education, and agriculture through voice interactions in local languages. It operates offline-first to accommodate low-bandwidth environments and includes analytics for policymakers to understand community needs.</p>
+        </div>
+
+        <h2>Glossary</h2>
+        <ul>
+            <li><span class="glossary-term">GramAI_System</span>: The complete voice-first civic assistant platform</li>
+            <li><span class="glossary-term">Voice_Interface</span>: The speech recognition and synthesis component that handles user interactions</li>
+            <li><span class="glossary-term">Content_Manager</span>: The component responsible for storing and retrieving civic information</li>
+            <li><span class="glossary-term">Sync_Engine</span>: The component that handles data synchronization between offline and online modes</li>
+            <li><span class="glossary-term">Analytics_Dashboard</span>: The web-based interface for policymakers to view usage data and community insights</li>
+            <li><span class="glossary-term">Language_Processor</span>: The component that handles multi-language support and translation</li>
+            <li><span class="glossary-term">Personalization_Engine</span>: The component that customizes responses based on user profile and location</li>
+            <li><span class="glossary-term">Offline_Storage</span>: Local data storage system that works without internet connectivity</li>
+            <li><span class="glossary-term">Government_Scheme</span>: Any official program or policy offered by government agencies</li>
+            <li><span class="glossary-term">Rural_User</span>: Primary end-user living in rural areas with limited internet connectivity</li>
+            <li><span class="glossary-term">Policymaker</span>: Government officials or administrators who use the analytics dashboard</li>
+        </ul>
+
+        <h2>Requirements Summary</h2>
+        <div style="background-color: #f8f9fa; padding: 20px; border-radius: 5px; margin: 20px 0;">
+            <ol>
+                <li><strong>Multi-Language Voice Interface</strong> - Voice commands in Kannada and Tulu with 85% accuracy</li>
+                <li><strong>Offline-First Operation</strong> - Works without internet, syncs when available</li>
+                <li><strong>Government Schemes Information</strong> - Comprehensive scheme details and eligibility</li>
+                <li><strong>Healthcare Information</strong> - Health guidance and facility information</li>
+                <li><strong>Education Information</strong> - Schools, scholarships, and skill development</li>
+                <li><strong>Agriculture Information</strong> - Farming guidance and market information</li>
+                <li><strong>Personalized Responses</strong> - Location and occupation-based customization</li>
+                <li><strong>Analytics Dashboard</strong> - Policymaker insights and reporting</li>
+                <li><strong>Data Privacy and Security</strong> - Encryption and anonymization</li>
+                <li><strong>System Performance</strong> - Works on basic smartphones with 2GB RAM</li>
+            </ol>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 5px; text-align: center; color: #6c757d;">
+            <p><strong>Document Generated:</strong> January 27, 2026</p>
+            <p><strong>Project:</strong> GramAI - Voice-First Civic Assistant for Rural Communities</p>
+            <p><strong>Total Requirements:</strong> 10 major requirements with 50 acceptance criteria</p>
+        </div>
+    </div>
+</body>
+</html>

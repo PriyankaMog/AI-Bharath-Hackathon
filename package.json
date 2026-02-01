@@ -1,0 +1,45 @@
+{
+  "name": "gramai-civic-assistant",
+  "version": "1.0.0",
+  "description": "Voice-first civic assistant for rural communities",
+  "architecture": {
+    "diagram": "mermaid",
+    "components": {
+      "mobile": ["Voice Interface", "Speech Recognition", "Language Processor", "Personalization Engine", "Content Manager", "Offline Storage", "MCP Client"],
+      "mcpServers": ["Government Schemes MCP", "Healthcare MCP", "Education MCP", "Agriculture MCP", "Translation MCP", "Location MCP"],
+      "backend": ["API Gateway", "Database", "Sync Service"]
+    },
+    "flow": "UI → ASR → LP → PE → CM → OS | CM → MCP_CLIENT → [MCP Servers] → API → DB/SYNC"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix"
+  },
+  "keywords": ["civic", "assistant", "voice", "rural", "offline"],
+  "author": "GramAI Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/sqlite3": "^3.1.8",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "fast-check": "^3.15.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6",
+    "node-cache": "^5.1.2",
+    "lz-string": "^1.5.0"
+  }
+}

@@ -1,0 +1,53 @@
+GRAMAI DESIGN DOCUMENT - COMPRESSED VERSION
+
+OVERVIEW: Voice-first civic assistant for rural India supporting Kannada/Tulu with offline operation.
+
+ARCHITECTURE: Hybrid offline-first with progressive enhancement, edge computing, eventual consistency.
+
+COMPONENTS:
+1. Voice Interface - Audio capture/synthesis, noise filtering, conversation state
+2. Speech Recognition - Multi-language speech-to-text, confidence scoring, offline models
+3. Language Processor - Intent classification, entity extraction, query understanding
+4. Content Manager - Information storage/retrieval, versioning, categorization, search
+5. Personalization Engine - User profiles, content customization, recommendations
+6. Offline Storage - Local encrypted data, space management, fast retrieval
+7. Sync Engine - Data synchronization, conflict resolution, bandwidth optimization
+8. Analytics Dashboard - Usage insights, community needs, policy reporting
+
+KEY INTERFACES:
+- VoiceInterface: startListening(), speak(), setNoiseThreshold()
+- SpeechRecognition: recognize(), loadLanguageModel(), calibrateForUser()
+- LanguageProcessor: processQuery(), extractEntities(), classifyIntent()
+- ContentManager: searchContent(), getSchemesByLocation(), getHealthcareInfo()
+- PersonalizationEngine: createUserProfile(), personalizeContent()
+- OfflineStorage: storeContent(), retrieveContent(), cleanupOldContent()
+- SyncEngine: startSync(), resolveSyncConflicts(), getSyncStatus()
+- AnalyticsDashboard: generateUsageReport(), getCommunityInsights()
+
+DATA MODELS:
+- UserProfile: location, occupation, language, interests, history
+- GovernmentScheme: eligibility, application process, documents, deadlines
+- HealthcareInfo: type, severity, facilities, emergency contacts
+- EducationInfo: institutions, admissions, scholarships
+- AgricultureInfo: crops, seasons, cultivation, pest management
+
+35 CORRECTNESS PROPERTIES covering:
+- Multi-language recognition accuracy (85%+)
+- Offline system operation
+- Content synchronization and filtering
+- Privacy and security compliance
+- Performance on low-resource devices
+- Error handling and recovery
+
+TECHNOLOGY STACK:
+Frontend: React Native, TypeScript, SQLite, Voice/TTS libraries
+Backend: Node.js, Express, PostgreSQL, Redis, JWT, Docker
+ML: TensorFlow Lite, OpenAI Whisper, spaCy, scikit-learn
+Infrastructure: AWS (EC2, S3, RDS), GitHub Actions, Nginx
+
+SECURITY: AES-256 encryption, TLS 1.3, JWT tokens, rate limiting, biometric auth
+PERFORMANCE: Lazy loading, caching, delta sync, connection pooling
+TESTING: Unit tests + Property-based testing with 100+ iterations per property
+
+DEPLOYMENT: Mobile app (Android), Backend services (microservices), Analytics dashboard (web)
+SCALABILITY: Horizontal scaling with microservices, database sharding, CDN integration
